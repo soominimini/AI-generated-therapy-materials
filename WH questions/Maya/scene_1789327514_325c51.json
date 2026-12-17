@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327514_325c51",
+  "age": 4,
+  "image": "images/scene_1789327514_325c51.jpg",
+  "receptive": [
+    "Who is sitting on the ground?",
+    "What animal is in the picture?",
+    "What is the child wearing on their feet?",
+    "Where are the child and squirrel?",
+    "What is covering the ground?"
+  ],
+  "expressive": [
+    "What animal is in the picture?",
+    "What is the child doing with their hand?",
+    "What is the child wearing on their feet?",
+    "Who is sitting on the ground with the squirrel?",
+    "Where is the child sitting?"
+  ]
+}
