@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338308_260f3f",
+  "age": 5,
+  "image": "images/scene_1789338308_260f3f.jpg",
+  "receptive": [
+    "Who is walking on the path?",
+    "What color are the front child's boots?",
+    "What is covering the path?",
+    "Where are the children walking?",
+    "When does this happen — what season is it?",
+    "Why is the child wearing a jacket?"
+  ],
+  "expressive": [
+    "What are the children walking on?",
+    "What is covering the path and the ground?",
+    "Who is in this picture?",
+    "Where are the children walking?",
+    "When do you think this picture was taken — what time of year is it?",
+    "How are the children moving along the path?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338640_b43588",
+  "age": 5,
+  "image": "images/scene_1789338640_b43588.jpg",
+  "receptive": [
+    "Who is standing in front of the chalkboard?",
+    "What color is the board on the wall?",
+    "What are the children doing with their arms?",
+    "Where is the teacher standing?",
+    "Why are the children raising their hands?",
+    "What subject is written on the chalkboard?"
+  ],
+  "expressive": [
+    "What do you see written on the board behind the teacher?",
+    "What are the children doing with their arms?",
+    "Who is standing in front of the chalkboard?",
+    "Where are the children sitting?",
+    "Why are the children raising their hands?",
+    "How is the teacher getting the children's attention — is she sitting down or standing up and pointing?"
+  ]
+}

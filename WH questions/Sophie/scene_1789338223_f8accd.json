@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338223_f8accd",
+  "age": 5,
+  "image": "images/scene_1789338223_f8accd.jpg",
+  "receptive": [
+    "What animal is in the picture?",
+    "What is the man doing with his hand?",
+    "Who is the man holding?",
+    "Where are the people?",
+    "Why is the giraffe leaning its head close?",
+    "What is the child wearing on their head?"
+  ],
+  "expressive": [
+    "What animal do you see in the picture?",
+    "What is the child wearing on their head?",
+    "Who is standing next to the child at the fence?",
+    "Where are the people standing?",
+    "What is the giraffe doing with its neck?",
+    "Why do you think the giraffe is leaning over the fence toward the people?"
+  ]
+}

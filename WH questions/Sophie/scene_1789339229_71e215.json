@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339229_71e215",
+  "age": 5,
+  "image": "images/scene_1789339229_71e215.jpg",
+  "receptive": [
+    "What is burning in the middle of the group?",
+    "What is set up behind the children?",
+    "Who is sitting closest to the fire?",
+    "Where are the children sitting?",
+    "Why are the children holding sticks over the fire?",
+    "When does this campfire happen?"
+  ],
+  "expressive": [
+    "What do you see in the middle of the people?",
+    "What is the big green thing behind the people?",
+    "Who is holding a stick over the fire?",
+    "Where are the people sitting?",
+    "Why do you think the people are holding sticks over the fire?",
+    "When do people usually use a tent and a campfire — during the day or at nighttime?"
+  ]
+}

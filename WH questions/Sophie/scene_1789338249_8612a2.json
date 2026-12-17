@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338249_8612a2",
+  "age": 5,
+  "image": "images/scene_1789338249_8612a2.jpg",
+  "receptive": [
+    "Who is painting the picture?",
+    "What is the child painting?",
+    "What is the child holding to paint?",
+    "Where is the child painting?",
+    "Why is the child using paint?",
+    "How is the child putting color on the canvas?"
+  ],
+  "expressive": [
+    "What is the child painting on the paper?",
+    "What is the child holding in her hand to paint with?",
+    "Who is making the painting?",
+    "Where is the child putting the paint?",
+    "How is the child making the rainbow — what is she using to put the paint on?",
+    "Why is the child holding a blue container?"
+  ]
+}

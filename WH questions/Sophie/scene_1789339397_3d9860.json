@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339397_3d9860",
+  "age": 5,
+  "image": "images/scene_1789339397_3d9860.jpg",
+  "receptive": [
+    "What is the man holding?",
+    "What color is the book?",
+    "Who is reading the book?",
+    "Where is the man sitting?",
+    "Why is the man looking at the book?",
+    "How does the man look?"
+  ],
+  "expressive": [
+    "What is the man holding in his hands?",
+    "What is the man doing?",
+    "Who is in this picture?",
+    "Where is the man sitting?",
+    "Why do you think the man is smiling?",
+    "How is the man holding the book?"
+  ]
+}

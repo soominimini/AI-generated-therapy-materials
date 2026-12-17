@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328615_ab468a",
+  "age": 5,
+  "image": "images/scene_1789328615_ab468a.jpg",
+  "receptive": [
+    "What is the child opening?",
+    "What is on the child's head?",
+    "Who is wearing the holiday sweater?",
+    "Where is the Christmas tree?",
+    "When does this celebration happen?",
+    "Why is the box glowing?"
+  ],
+  "expressive": [
+    "What is the child wearing on their head?",
+    "What is the child doing with the big box?",
+    "Who is opening the present?",
+    "Where is the Christmas tree?",
+    "When do people open presents like this — what holiday is it?",
+    "Why do you think the child is opening the box?"
+  ]
+}

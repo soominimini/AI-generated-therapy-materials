@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338338_99873e",
+  "age": 5,
+  "image": "images/scene_1789338338_99873e.jpg",
+  "receptive": [
+    "What is the child looking through?",
+    "What color is the magnifying glass?",
+    "Who is sitting at the table?",
+    "Where are the science toys?",
+    "Why is the child using the magnifying glass?",
+    "How is the child holding the magnifying glass?"
+  ],
+  "expressive": [
+    "What is the child holding up to look through?",
+    "What other science tools do you see on the table?",
+    "Who is doing the science experiment?",
+    "Where is the child sitting to do the experiment?",
+    "How is the child looking at things — with their eyes alone or with a special tool?",
+    "Why do you think the child is using a magnifying glass?"
+  ]
+}

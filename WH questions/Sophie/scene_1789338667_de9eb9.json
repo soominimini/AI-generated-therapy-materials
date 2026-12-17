@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338667_de9eb9",
+  "age": 5,
+  "image": "images/scene_1789338667_de9eb9.jpg",
+  "receptive": [
+    "Who is sitting by the tree?",
+    "What color are the child's shoes?",
+    "What is behind the child?",
+    "Where is the child sitting?",
+    "What flags are in the picture?",
+    "How is the child resting?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the child doing?",
+    "What do you see in the background?",
+    "Where is the child sitting?",
+    "Why might the child be leaning against the tree?",
+    "How is the child dressed?"
+  ]
+}

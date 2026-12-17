@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328744_f98b4f",
+  "age": 5,
+  "image": "images/scene_1789328744_f98b4f.jpg",
+  "receptive": [
+    "What animal is in the picture?",
+    "What is covering the ground?",
+    "Who is reaching toward the squirrel?",
+    "Where is the child sitting?",
+    "When does this happen — what season is it?",
+    "Why is the child reaching out their hand?"
+  ],
+  "expressive": [
+    "What animal is in the picture?",
+    "What is all over the ground in the picture?",
+    "Who is sitting with the squirrel?",
+    "Where is the child sitting?",
+    "What is the child doing with their hand?",
+    "Why do you think the child is holding out their hand to the squirrel?"
+  ]
+}

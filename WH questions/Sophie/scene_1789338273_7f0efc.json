@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338273_7f0efc",
+  "age": 5,
+  "image": "images/scene_1789338273_7f0efc.jpg",
+  "receptive": [
+    "What is the child using to eat?",
+    "What is in the glass on the table?",
+    "Who is sitting at the table?",
+    "Where is the child sitting?",
+    "Why is the child holding a spoon?",
+    "How is the child getting the food?"
+  ],
+  "expressive": [
+    "What is the child eating from?",
+    "What is the child holding in their hand?",
+    "Who is sitting at the table?",
+    "Where is the child sitting?",
+    "What is the child doing?",
+    "Why is the child leaning in close to the food?"
+  ]
+}

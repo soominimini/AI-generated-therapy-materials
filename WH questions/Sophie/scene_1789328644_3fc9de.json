@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328644_3fc9de",
+  "age": 5,
+  "image": "images/scene_1789328644_3fc9de.jpg",
+  "receptive": [
+    "Who is blowing the bubbles?",
+    "What is the girl holding?",
+    "What is floating in the air?",
+    "Where is the girl playing?",
+    "Why is the girl blowing air?",
+    "How is the girl making the bubbles?"
+  ],
+  "expressive": [
+    "What is the child holding in the picture?",
+    "What is floating in the air around the child?",
+    "Who is blowing the bubbles?",
+    "Where is the child blowing bubbles?",
+    "How is the child making the bubbles come out?",
+    "Why do you think the child is using the bubble wand?"
+  ]
+}

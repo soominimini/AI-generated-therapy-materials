@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328773_8a88be",
+  "age": 5,
+  "image": "images/scene_1789328773_8a88be.jpg",
+  "receptive": [
+    "What are the girls doing?",
+    "What animal is with the girls?",
+    "Who is running with the dog?",
+    "Where are the girls playing?",
+    "How are the girls moving?",
+    "Why are the girls outside?"
+  ],
+  "expressive": [
+    "What animal is running with the girls?",
+    "What are the girls wearing on their heads?",
+    "Who is running in the park?",
+    "Where are the girls and the dog playing?",
+    "How are the girls moving in the picture?",
+    "Why do you think the girls are running with the dog?"
+  ]
+}

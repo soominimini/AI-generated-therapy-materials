@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339427_ad4f6a",
+  "age": 5,
+  "image": "images/scene_1789339427_ad4f6a.jpg",
+  "receptive": [
+    "What is the child about to kick?",
+    "What color is the grass?",
+    "Who is running toward the ball?",
+    "Where is the child playing?",
+    "Why is the child running fast?",
+    "How is the child moving?"
+  ],
+  "expressive": [
+    "What sport is the child playing?",
+    "What is the child wearing?",
+    "Who is running toward the ball?",
+    "Where is the child playing soccer?",
+    "How is the child moving toward the ball?",
+    "Why is the child running toward the ball?"
+  ]
+}

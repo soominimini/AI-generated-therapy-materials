@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328693_e9a9c9",
+  "age": 5,
+  "image": "images/scene_1789328693_e9a9c9.jpg",
+  "receptive": [
+    "What are the children building?",
+    "What color is the bucket?",
+    "Who is playing on the beach?",
+    "Where are the children playing?",
+    "Why do the children have a bucket?",
+    "How is one child helping build the sandcastle?"
+  ],
+  "expressive": [
+    "What are the children building in the sand?",
+    "What yellow thing do you see near the children?",
+    "Who is leaning forward and touching the sand?",
+    "Where are the children playing?",
+    "Why do the children have a bucket with them?",
+    "How are the children making the sandcastle — with their hands or with a tool?"
+  ]
+}

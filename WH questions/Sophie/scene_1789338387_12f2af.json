@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338387_12f2af",
+  "age": 5,
+  "image": "images/scene_1789338387_12f2af.jpg",
+  "receptive": [
+    "What is on the child's head?",
+    "What is the child wearing on their feet?",
+    "Who is wearing the blue helmet?",
+    "Where is the child skating?",
+    "Why is the child wearing knee pads?",
+    "How is the child moving?"
+  ],
+  "expressive": [
+    "What is the child wearing on their head?",
+    "What is the child doing?",
+    "Who else is in the picture besides the skater?",
+    "Where is the child skating?",
+    "Why is the child wearing a helmet and pads?",
+    "How is the child keeping their balance while skating?"
+  ]
+}

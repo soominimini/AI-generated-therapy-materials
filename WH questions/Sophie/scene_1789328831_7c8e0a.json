@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328831_7c8e0a",
+  "age": 5,
+  "image": "images/scene_1789328831_7c8e0a.jpg",
+  "receptive": [
+    "What animals are at the fence?",
+    "What are the elephants using to reach the child?",
+    "Who is standing at the fence?",
+    "Where are the elephants and child?",
+    "Why are the elephants reaching toward the child?",
+    "How is the child giving something to the elephant?"
+  ],
+  "expressive": [
+    "What animals do you see in this picture?",
+    "What is the elephant doing with its trunk?",
+    "Who is standing at the fence?",
+    "Where are the elephants and the child?",
+    "Why is the child reaching toward the elephant?",
+    "How is the child reaching the elephant — from far away or up close at the fence?"
+  ]
+}

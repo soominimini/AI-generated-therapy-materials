@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339143_14f298",
+  "age": 5,
+  "image": "images/scene_1789339143_14f298.jpg",
+  "receptive": [
+    "What is flying in the sky?",
+    "What is next to the person on the floor?",
+    "Who is standing by the big window?",
+    "Where is the person standing?",
+    "Why is the person looking out the window?",
+    "How is the person carrying their bag?"
+  ],
+  "expressive": [
+    "What is flying in the sky in this picture?",
+    "What is the big bag on wheels next to the person called?",
+    "Who is standing and looking out the window?",
+    "Where is the person standing?",
+    "Why do you think the person has a suitcase with them?",
+    "How is the person moving their suitcase — are they carrying it or rolling it?"
+  ]
+}

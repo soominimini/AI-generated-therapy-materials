@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338494_1be920",
+  "age": 5,
+  "image": "images/scene_1789338494_1be920.jpg",
+  "receptive": [
+    "What is the girl holding in her hands?",
+    "What is on the table in front of the children?",
+    "Who is holding the decorated ball?",
+    "Where are the children sitting?",
+    "Why do the children have papers and supplies?",
+    "How many children are at the table?"
+  ],
+  "expressive": [
+    "What is the child in the blue shirt holding?",
+    "What are the children doing at the table?",
+    "Who is sitting at the front of the table?",
+    "Where are the children doing their craft?",
+    "Why do you think the children have paper and materials on the table?",
+    "How are the children holding their craft materials — with one hand or two hands?"
+  ]
+}

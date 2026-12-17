@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339468_7f4cec",
+  "age": 5,
+  "image": "images/scene_1789339468_7f4cec.jpg",
+  "receptive": [
+    "Who is on the ride?",
+    "What color is the ride car?",
+    "What are the children holding onto?",
+    "Where are the children?",
+    "Why are the children holding the bar?",
+    "How are the children moving?"
+  ],
+  "expressive": [
+    "What are the children holding onto?",
+    "What big ride do you see in the background?",
+    "Who is riding the amusement park ride?",
+    "Where are the children?",
+    "What are the children doing?",
+    "Why are the children holding the bar tightly?"
+  ]
+}

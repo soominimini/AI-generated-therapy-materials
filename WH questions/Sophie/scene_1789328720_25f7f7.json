@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328720_25f7f7",
+  "age": 5,
+  "image": "images/scene_1789328720_25f7f7.jpg",
+  "receptive": [
+    "Who is picking apples from the tree?",
+    "What is the girl reaching for on the tree?",
+    "What color is the girl's dress?",
+    "Where is the girl standing?",
+    "Why is the girl reaching up high?",
+    "How is the girl getting the apple?"
+  ],
+  "expressive": [
+    "What is the girl picking from the tree?",
+    "What color is the girl's dress?",
+    "Who is in this picture?",
+    "Where is the girl standing?",
+    "How is the girl getting the apple — is she reaching up high or bending down low?",
+    "Why do you think the girl is smiling?"
+  ]
+}

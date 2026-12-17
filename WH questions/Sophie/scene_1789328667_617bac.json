@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328667_617bac",
+  "age": 5,
+  "image": "images/scene_1789328667_617bac.jpg",
+  "receptive": [
+    "What are the people riding?",
+    "What is the bigger person wearing on their back?",
+    "Who is wearing a helmet?",
+    "Where are the people riding their bikes?",
+    "Why is the bigger person wearing a helmet?",
+    "How are the two people moving?"
+  ],
+  "expressive": [
+    "What are the two people riding in this picture?",
+    "What is the bigger person wearing on their back?",
+    "Who is wearing a helmet in this picture?",
+    "Where are the two people riding their bikes?",
+    "Why do you think the bigger person is wearing a helmet?",
+    "How are the two people moving — are they going fast or slow?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789339347_b5de7c",
+  "age": 5,
+  "image": "images/scene_1789339347_b5de7c.jpg",
+  "receptive": [
+    "Who is sitting at the table?",
+    "What is the girl holding in her hand?",
+    "What is open on the table next to the girl?",
+    "Where is the girl sitting?",
+    "Why is the girl holding a pen?",
+    "How is the girl writing — with one hand or two hands?"
+  ],
+  "expressive": [
+    "What is the person writing in?",
+    "What else is on the table besides the notebook?",
+    "Who is doing the writing in this picture?",
+    "Where is the person sitting?",
+    "What is the person holding in their hand?",
+    "Why do you think the person is writing in the notebook?"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338559_76e8d3",
+  "age": 5,
+  "image": "images/scene_1789338559_76e8d3.jpg",
+  "receptive": [
+    "Who is going down the hill?",
+    "What is the child riding on?",
+    "What color is the child's hat?",
+    "Where is the child sledding?",
+    "Why is the child on the sled?",
+    "How is the child lying on the sled?"
+  ],
+  "expressive": [
+    "What is the child riding on?",
+    "What is the child wearing on their head and hands?",
+    "Who is going down the hill?",
+    "Where is the child sledding?",
+    "Why is the child wearing a hat and mittens?",
+    "How is the child going down the hill — sitting up or lying on their tummy?"
+  ]
+}

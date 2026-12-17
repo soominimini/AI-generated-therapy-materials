@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328855_9730a5",
+  "age": 5,
+  "image": "images/scene_1789328855_9730a5.jpg",
+  "receptive": [
+    "Who is decorating the gingerbread house?",
+    "What is the girl decorating?",
+    "What is on top of the gingerbread house?",
+    "Where is the gingerbread house?",
+    "When do people usually make gingerbread houses?",
+    "Why is the girl reaching toward the house?"
+  ],
+  "expressive": [
+    "What is the girl decorating?",
+    "What do you see on top of the gingerbread house?",
+    "Who is in this picture?",
+    "Where are the lights in this picture?",
+    "When do people usually make gingerbread houses — at Christmastime or at summertime?",
+    "How is the girl putting the decorations on the house — with her hands or with a spoon?"
+  ]
+}

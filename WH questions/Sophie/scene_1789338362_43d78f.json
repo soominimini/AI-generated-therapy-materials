@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338362_43d78f",
+  "age": 5,
+  "image": "images/scene_1789338362_43d78f.jpg",
+  "receptive": [
+    "What color is the bucket?",
+    "What is the child sitting in?",
+    "Who is playing in the sandbox?",
+    "Where is the child playing?",
+    "Why does the child have a shovel?",
+    "How is the child dressed?"
+  ],
+  "expressive": [
+    "What is the child playing with in the sand?",
+    "What is the child sitting in?",
+    "Who is playing in the sandbox?",
+    "Where is the child playing?",
+    "How is the child moving the sand — with their hands or with a tool?",
+    "Why do you think the child has a bucket in the sandbox?"
+  ]
+}

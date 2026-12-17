@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338410_9085ad",
+  "age": 5,
+  "image": "images/scene_1789338410_9085ad.jpg",
+  "receptive": [
+    "Who is in this picture?",
+    "What is the child holding in their hands?",
+    "What is on the ground around the child?",
+    "Where is the child playing?",
+    "How is the child looking at the object?",
+    "Why is the child looking at their hands?"
+  ],
+  "expressive": [
+    "What is the child holding in their hands?",
+    "What is on the ground around the child?",
+    "Who is in this picture?",
+    "Where is the child playing?",
+    "What is the child doing with the object in their hands?",
+    "Why do you think the child is looking so closely at the object?"
+  ]
+}

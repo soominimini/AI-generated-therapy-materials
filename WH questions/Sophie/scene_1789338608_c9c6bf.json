@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789338608_c9c6bf",
+  "age": 5,
+  "image": "images/scene_1789338608_c9c6bf.jpg",
+  "receptive": [
+    "What is in the middle of the two children?",
+    "What is the snowman wearing around its neck?",
+    "Who is standing next to the snowman?",
+    "Where are the children and snowman?",
+    "When do people usually build snowmen?",
+    "Why are the children wearing hats and coats?"
+  ],
+  "expressive": [
+    "What did the children build outside in the snow?",
+    "What is the snowman wearing around its neck?",
+    "Who is standing next to the snowman?",
+    "Where are the children and the snowman?",
+    "When do you think people build snowmen — in summer or in winter?",
+    "How are the children touching the snowman?"
+  ]
+}
