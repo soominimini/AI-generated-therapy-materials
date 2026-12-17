@@ -1,0 +1,1 @@
+Sophie is in the living room with her dad. They are looking at a small, fluffy rabbit in a box. The rabbit is sitting in the corner of the box. Sophie picks up a soft carrot and puts it inside the box. Dad puts a tiny bowl of water next to the carrot. The rabbit hops over to the carrot. Sophie and her dad are laughing and clapping their hands. The rabbit is their new pet.
