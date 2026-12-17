@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327551_c45a6e",
+  "age": 4,
+  "image": "images/scene_1789327551_c45a6e.jpg",
+  "receptive": [
+    "Who is picking the apple?",
+    "What is the girl reaching for?",
+    "What color is the girl's dress?",
+    "Where is the girl standing?",
+    "What is the girl holding in her hand?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the girl doing with her hand?",
+    "What is the girl holding in her other hand?",
+    "Where is the girl standing?",
+    "What color is the girl's dress?"
+  ]
+}

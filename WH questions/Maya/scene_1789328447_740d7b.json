@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328447_740d7b",
+  "age": 4,
+  "image": "images/scene_1789328447_740d7b.jpg",
+  "receptive": [
+    "Who is on the ride?",
+    "What color is the ride?",
+    "What are the children holding onto?",
+    "Where are the children?",
+    "What big ride is in the background?"
+  ],
+  "expressive": [
+    "What are the children holding onto?",
+    "What are the children doing?",
+    "What big ride do you see in the background?",
+    "Who is on the ride?",
+    "Where are the children?"
+  ]
+}

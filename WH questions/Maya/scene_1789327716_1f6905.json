@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327716_1f6905",
+  "age": 4,
+  "image": "images/scene_1789327716_1f6905.jpg",
+  "receptive": [
+    "Who is running with the dog?",
+    "What animal is in the picture?",
+    "Where are the girls running?",
+    "What color is the dog?",
+    "What are the girls wearing on their heads?"
+  ],
+  "expressive": [
+    "Who is running in the picture?",
+    "What are the girls doing?",
+    "What animal is with the girls?",
+    "What are the girls wearing on their heads?",
+    "Where are the girls running?"
+  ]
+}

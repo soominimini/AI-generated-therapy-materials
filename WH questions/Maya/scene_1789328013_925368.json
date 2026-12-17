@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328013_925368",
+  "age": 4,
+  "image": "images/scene_1789328013_925368.jpg",
+  "receptive": [
+    "What is on the child's head?",
+    "What is the child doing?",
+    "What color is the child's helmet?",
+    "Who is wearing knee pads?",
+    "Where are the children?"
+  ],
+  "expressive": [
+    "Who is in the picture?",
+    "What is the child doing?",
+    "What is the child wearing on their head?",
+    "What is on the child's feet?",
+    "Where is the child skating?"
+  ]
+}

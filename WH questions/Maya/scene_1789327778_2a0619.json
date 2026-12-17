@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327778_2a0619",
+  "age": 4,
+  "image": "images/scene_1789327778_2a0619.jpg",
+  "receptive": [
+    "Who is decorating the gingerbread house?",
+    "What is the girl decorating?",
+    "What color is the girl's headband?",
+    "Where are the lights in the picture?",
+    "What is the girl doing with her hand?"
+  ],
+  "expressive": [
+    "What is the girl building or decorating?",
+    "What is the girl doing with her hands?",
+    "What do you see on top of the gingerbread house?",
+    "Who is decorating the gingerbread house?",
+    "Where are the lights in the picture?"
+  ]
+}

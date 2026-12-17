@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327919_0e36db",
+  "age": 4,
+  "image": "images/scene_1789327919_0e36db.jpg",
+  "receptive": [
+    "Who is walking on the path?",
+    "What color is the front child's coat?",
+    "What is covering the path?",
+    "Where are the children walking?",
+    "What color are the front child's boots?"
+  ],
+  "expressive": [
+    "Who do you see in this picture?",
+    "What are the children doing?",
+    "What color are the boots on the child in front?",
+    "What is covering the ground and the path?",
+    "Where are the children walking?"
+  ]
+}

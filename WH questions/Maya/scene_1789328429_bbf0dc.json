@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328429_bbf0dc",
+  "age": 4,
+  "image": "images/scene_1789328429_bbf0dc.jpg",
+  "receptive": [
+    "What is the child kicking?",
+    "What color is the grass?",
+    "What is the child wearing on their body?",
+    "Who is playing with the ball?",
+    "Where is the child playing?"
+  ],
+  "expressive": [
+    "What is the child kicking?",
+    "What is the child doing?",
+    "What is the child wearing?",
+    "Who is playing in this picture?",
+    "Where is the child playing?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327667_5f258e",
+  "age": 4,
+  "image": "images/scene_1789327667_5f258e.jpg",
+  "receptive": [
+    "Who is opening the box?",
+    "What is on the child's head?",
+    "What is the child opening?",
+    "Where is the fire?",
+    "What has colorful lights on it?"
+  ],
+  "expressive": [
+    "What is on the child's head?",
+    "What is the child doing?",
+    "What do you see on the tree in the background?",
+    "Who is opening the present?",
+    "Where is the fire burning?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328227_804db4",
+  "age": 4,
+  "image": "images/scene_1789328227_804db4.jpg",
+  "receptive": [
+    "Who is sitting on the grass?",
+    "What color is the child's jacket?",
+    "Where is the child sitting?",
+    "What is behind the child?",
+    "What flags are in the picture?"
+  ],
+  "expressive": [
+    "Who is in the picture?",
+    "What is the child doing?",
+    "Where is the child sitting?",
+    "What is behind the child in the picture?",
+    "What flags do you see in the picture?"
+  ]
+}

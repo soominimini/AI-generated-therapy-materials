@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327982_e0df53",
+  "age": 4,
+  "image": "images/scene_1789327982_e0df53.jpg",
+  "receptive": [
+    "Who is playing in the sand?",
+    "What color is the bucket?",
+    "What is the child sitting in?",
+    "Where is the child playing?",
+    "What is the child wearing on top?"
+  ],
+  "expressive": [
+    "Who is playing in the sandbox?",
+    "What is the child doing with the sand?",
+    "What color is the bucket in the sandbox?",
+    "Where is the child sitting?",
+    "What is the child wearing on top?"
+  ]
+}

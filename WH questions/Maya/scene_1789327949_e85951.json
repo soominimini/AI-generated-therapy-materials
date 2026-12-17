@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327949_e85951",
+  "age": 4,
+  "image": "images/scene_1789327949_e85951.jpg",
+  "receptive": [
+    "Who is looking through the magnifying glass?",
+    "What is the child holding up to look through?",
+    "What color is the child's shirt?",
+    "Where is the child sitting?",
+    "What color is the magnifying glass?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the child doing with the big green circle?",
+    "What is the child holding?",
+    "What colors do you see on the table?",
+    "Where is the child sitting?"
+  ]
+}

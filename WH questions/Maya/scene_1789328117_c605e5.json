@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328117_c605e5",
+  "age": 4,
+  "image": "images/scene_1789328117_c605e5.jpg",
+  "receptive": [
+    "Who is on the sled?",
+    "What color is the child's hat?",
+    "What is the child riding on?",
+    "Where is the child sledding?",
+    "What color is the sled?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the child doing?",
+    "What color is the child's hat?",
+    "What is the child sitting on?",
+    "Where is the child sledding?"
+  ]
+}

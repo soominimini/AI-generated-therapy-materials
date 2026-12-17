@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327889_01c0ad",
+  "age": 4,
+  "image": "images/scene_1789327889_01c0ad.jpg",
+  "receptive": [
+    "Who is sitting at the table?",
+    "What is the child holding?",
+    "What is on the table in front of the child?",
+    "Where is the child sitting?",
+    "What color is the child's shirt?"
+  ],
+  "expressive": [
+    "Who is sitting at the table?",
+    "What is the child doing?",
+    "What is the child holding?",
+    "What is on the plate in front of the child?",
+    "Where is the child sitting?"
+  ]
+}

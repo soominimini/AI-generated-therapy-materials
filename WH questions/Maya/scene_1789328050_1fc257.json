@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328050_1fc257",
+  "age": 4,
+  "image": "images/scene_1789328050_1fc257.jpg",
+  "receptive": [
+    "Who is in the picture?",
+    "What is the child holding?",
+    "What is on the ground?",
+    "Where is the child?",
+    "What is the child doing?"
+  ],
+  "expressive": [
+    "Who do you see in this picture?",
+    "What is the child doing with their hands?",
+    "What do you see on the ground around the child?",
+    "Where is the child sitting?",
+    "What colors do you see on the trees in the picture?"
+  ]
+}

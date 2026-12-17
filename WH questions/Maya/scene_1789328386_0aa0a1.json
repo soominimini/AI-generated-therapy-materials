@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328386_0aa0a1",
+  "age": 4,
+  "image": "images/scene_1789328386_0aa0a1.jpg",
+  "receptive": [
+    "Who is sitting at the table?",
+    "What is the girl writing in?",
+    "What is the girl holding in her hand?",
+    "What is the open computer on the table called?",
+    "Where is the girl sitting?"
+  ],
+  "expressive": [
+    "Who do you see in the picture?",
+    "What is the person doing with their hand?",
+    "What is the big thing open on the table?",
+    "What is the person writing in?",
+    "Where is the person sitting?"
+  ]
+}

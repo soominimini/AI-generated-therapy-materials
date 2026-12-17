@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327818_893bc1",
+  "age": 4,
+  "image": "images/scene_1789327818_893bc1.jpg",
+  "receptive": [
+    "What animal is in the picture?",
+    "What is the giraffe doing?",
+    "Who is standing next to the giraffe?",
+    "Where are the people standing?",
+    "What is the child wearing on their head?"
+  ],
+  "expressive": [
+    "What animal do you see in the picture?",
+    "What is the giraffe doing?",
+    "What is the child wearing on their head?",
+    "Where are the people standing?",
+    "Who is standing next to the child?"
+  ]
+}

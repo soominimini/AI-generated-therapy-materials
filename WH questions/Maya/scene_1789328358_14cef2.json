@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328358_14cef2",
+  "age": 4,
+  "image": "images/scene_1789328358_14cef2.jpg",
+  "receptive": [
+    "What is in the middle of the people?",
+    "What is behind the people?",
+    "What are the people holding over the fire?",
+    "Who is sitting around the fire?",
+    "Where are the people sitting?"
+  ],
+  "expressive": [
+    "What is in the middle of the people that is burning and making light?",
+    "What are the people doing with their sticks near the fire?",
+    "What is the big green thing behind the people?",
+    "Who is sitting around the campfire?",
+    "Where are the people having their campfire?"
+  ]
+}

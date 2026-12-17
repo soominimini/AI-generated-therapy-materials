@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327846_8b4d1c",
+  "age": 4,
+  "image": "images/scene_1789327846_8b4d1c.jpg",
+  "receptive": [
+    "Who is painting the picture?",
+    "What is the child painting?",
+    "What is the child holding in one hand?",
+    "What color is the cup the child is holding?",
+    "Where is the painting?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the child doing?",
+    "What is the child holding in their hand?",
+    "What did the child paint on the canvas?",
+    "Where is the child painting — on the rainbow or on the floor?"
+  ]
+}

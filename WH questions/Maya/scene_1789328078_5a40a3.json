@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328078_5a40a3",
+  "age": 4,
+  "image": "images/scene_1789328078_5a40a3.jpg",
+  "receptive": [
+    "Who is sitting at the table?",
+    "What is the girl in the blue shirt holding?",
+    "What is on the table?",
+    "Where are the children sitting?",
+    "What is the small child holding?"
+  ],
+  "expressive": [
+    "What is the girl in the blue shirt holding?",
+    "What are the children doing at the table?",
+    "What do you see on the table?",
+    "Who is using the scissors?",
+    "Where are the children sitting?"
+  ]
+}

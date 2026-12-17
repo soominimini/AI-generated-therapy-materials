@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327619_a90bf0",
+  "age": 4,
+  "image": "images/scene_1789327619_a90bf0.jpg",
+  "receptive": [
+    "What are the girls riding?",
+    "What is on the big girl's back?",
+    "What color are the wheels on the big girl's bike?",
+    "Who is wearing a backpack?",
+    "Where are the girls riding their bikes?"
+  ],
+  "expressive": [
+    "What are the girls riding?",
+    "What is the girl in front carrying on her back?",
+    "What is on the front of the smaller bike?",
+    "Who is riding the bigger bike?",
+    "Where are the girls riding their bikes?"
+  ]
+}

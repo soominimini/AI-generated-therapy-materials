@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328249_a75728",
+  "age": 4,
+  "image": "images/scene_1789328249_a75728.jpg",
+  "receptive": [
+    "Who is cooking in the kitchen?",
+    "What is the woman stirring the food in?",
+    "What is in the basket on the counter?",
+    "Where is the woman cooking?",
+    "What is hanging on the wall?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the woman doing?",
+    "What is the woman cooking in?",
+    "What is in the basket on the counter?",
+    "Where is the woman cooking?"
+  ]
+}

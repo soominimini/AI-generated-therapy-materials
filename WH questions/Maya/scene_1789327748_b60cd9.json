@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327748_b60cd9",
+  "age": 4,
+  "image": "images/scene_1789327748_b60cd9.jpg",
+  "receptive": [
+    "Who is standing at the fence?",
+    "What animals are reaching over the fence?",
+    "What are the elephants using to reach the child?",
+    "Where is the child standing?",
+    "What color are the child's shorts?"
+  ],
+  "expressive": [
+    "What animals do you see in this picture?",
+    "What is the child doing with the elephants?",
+    "What are the elephants doing with their trunks?",
+    "Who is standing at the fence?",
+    "Where is the child standing?"
+  ]
+}

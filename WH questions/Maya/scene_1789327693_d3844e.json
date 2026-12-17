@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789327693_d3844e",
+  "age": 4,
+  "image": "images/scene_1789327693_d3844e.jpg",
+  "receptive": [
+    "What is the girl putting on the tree?",
+    "What color is the girl's sweater?",
+    "What is on the Christmas tree?",
+    "Who is decorating the Christmas tree?",
+    "Where are the people standing?"
+  ],
+  "expressive": [
+    "What is on the Christmas tree?",
+    "What is the girl doing?",
+    "What is the girl holding?",
+    "Who is decorating the Christmas tree?",
+    "Where is the girl standing?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328196_c0e692",
+  "age": 4,
+  "image": "images/scene_1789328196_c0e692.jpg",
+  "receptive": [
+    "Who is standing at the board?",
+    "What color is the board on the wall?",
+    "What are the children doing with their hands?",
+    "Where is the teacher standing?",
+    "What is written on the board?"
+  ],
+  "expressive": [
+    "Who is standing at the chalkboard?",
+    "What are the children doing with their hands?",
+    "What is on the big green board behind the teacher?",
+    "Where is the teacher standing?",
+    "What color is the board on the wall?"
+  ]
+}

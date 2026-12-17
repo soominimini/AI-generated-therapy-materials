@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328408_3b133d",
+  "age": 4,
+  "image": "images/scene_1789328408_3b133d.jpg",
+  "receptive": [
+    "Who is in the picture?",
+    "What is the man holding?",
+    "What color is the book?",
+    "Where is the man standing?",
+    "What is the man doing?"
+  ],
+  "expressive": [
+    "Who is in this picture?",
+    "What is the man holding?",
+    "What is the man doing?",
+    "What color is the book?",
+    "Where is the man sitting?"
+  ]
+}

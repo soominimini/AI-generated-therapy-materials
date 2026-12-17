@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328321_f004ce",
+  "age": 4,
+  "image": "images/scene_1789328321_f004ce.jpg",
+  "receptive": [
+    "What is flying in the sky?",
+    "What is the person pulling?",
+    "Who is standing near the suitcase?",
+    "Where is the airplane?",
+    "What color is the suitcase?"
+  ],
+  "expressive": [
+    "What is flying up in the sky?",
+    "What is the person pulling behind them?",
+    "What is the person doing?",
+    "Who do you see in this picture?",
+    "Where is the airplane?"
+  ]
+}

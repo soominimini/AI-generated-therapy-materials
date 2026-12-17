@@ -1,0 +1,19 @@
+{
+  "id": "maya_scene_1789328159_67a6d4",
+  "age": 4,
+  "image": "images/scene_1789328159_67a6d4.jpg",
+  "receptive": [
+    "Who is in the middle of the picture?",
+    "What color are the children's hats?",
+    "What does the snowman have on its body?",
+    "Where are the children and snowman?",
+    "What are the children doing to the snowman?"
+  ],
+  "expressive": [
+    "What is in the middle of the picture?",
+    "What are the children doing to the snowman?",
+    "What is the snowman wearing around his neck?",
+    "Who is standing next to the snowman?",
+    "Where are the children and the snowman?"
+  ]
+}
