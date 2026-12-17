@@ -1,0 +1,21 @@
+{
+  "id": "sophie_scene_1789328573_41ba94",
+  "age": 5,
+  "image": "images/scene_1789328573_41ba94.jpg",
+  "receptive": [
+    "What is the child reaching for on the tree?",
+    "What kind of tree is in the picture?",
+    "Who is reaching toward the Christmas tree?",
+    "Where is the candy cane being placed?",
+    "When do people decorate a tree like this?",
+    "Why is the child reaching toward the tree?"
+  ],
+  "expressive": [
+    "What is on the Christmas tree?",
+    "What is the child doing with the candy cane?",
+    "Who is decorating the Christmas tree?",
+    "Where is the child standing?",
+    "When do people usually decorate a Christmas tree like this?",
+    "Why is the child putting a candy cane on the tree?"
+  ]
+}
